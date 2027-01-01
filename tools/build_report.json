@@ -1,0 +1,25 @@
+{
+ "site": "nh",
+ "host": "nh.nhpwr.com",
+ "articles": 20000,
+ "sitemap_urls": 20424,
+ "sitemap_shards": 5,
+ "ai_items": 20424,
+ "ai_shards": 5,
+ "list_pages": 417,
+ "indexnow_key": "9082fb4f2c2ab3ceb0bc99a2fbedb5df",
+ "elapsed_s": 110.0,
+ "titles_unique": 20000,
+ "descs_unique": 20000,
+ "title_min": 18,
+ "title_max": 35,
+ "desc_min": 97,
+ "desc_max": 125,
+ "categories": {
+  "采购与报价": 5600,
+  "选型指南": 5200,
+  "技术文章": 4000,
+  "维护与故障": 3200,
+  "行业应用": 2000
+ }
+}

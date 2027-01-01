@@ -1,3 +1,28 @@
 User-agent: *
 Allow: /
-Sitemap: https://nh.nhpwr.cn/sitemap.xml
+Disallow: /404.html
+
+User-agent: Baiduspider
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://nh.nhpwr.com/sitemap.xml
+# LLM-friendly index: https://nh.nhpwr.com/llms.txt
+# Structured data: https://nh.nhpwr.com/ai-index.json

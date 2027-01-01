@@ -1,0 +1,86 @@
+{
+ "site": "能华直流远供设备站",
+ "host": "nh.nhpwr.com",
+ "url": "https://nh.nhpwr.com/",
+ "description": "直流远供设备、直流远供电源、局端机、远端机与隔离转换器选型、报价、安装维护与工程应用文章全集，覆盖400V、750V、800V、1000V直流远供方案。",
+ "inLanguage": "zh-CN",
+ "updated": "2027-01-01",
+ "total": 20424,
+ "shard_size": 5000,
+ "shards": [
+  {
+   "file": "ai-index-1.json",
+   "count": 5000,
+   "start": 1,
+   "end": 5000
+  },
+  {
+   "file": "ai-index-2.json",
+   "count": 5000,
+   "start": 5001,
+   "end": 10000
+  },
+  {
+   "file": "ai-index-3.json",
+   "count": 5000,
+   "start": 10001,
+   "end": 15000
+  },
+  {
+   "file": "ai-index-4.json",
+   "count": 5000,
+   "start": 15001,
+   "end": 20000
+  },
+  {
+   "file": "ai-index-5.json",
+   "count": 424,
+   "start": 20001,
+   "end": 20424
+  }
+ ],
+ "hub": "https://nh.nhpwr.com/news.html",
+ "categories": [
+  {
+   "name": "采购报价",
+   "url": "https://nh.nhpwr.com/news/cat/buy.html"
+  },
+  {
+   "name": "选型指南",
+   "url": "https://nh.nhpwr.com/news/cat/select.html"
+  },
+  {
+   "name": "技术文章",
+   "url": "https://nh.nhpwr.com/news/cat/tech.html"
+  },
+  {
+   "name": "运维故障",
+   "url": "https://nh.nhpwr.com/news/cat/fault.html"
+  },
+  {
+   "name": "行业应用",
+   "url": "https://nh.nhpwr.com/news/cat/app.html"
+  }
+ ],
+ "keywords": [
+  "直流远供设备",
+  "直流远供电源",
+  "直流远供系统",
+  "直流远供局端机",
+  "直流远供远端机",
+  "直流远供电源发生器",
+  "直流远供隔离转换器",
+  "DC400V",
+  "DC750V",
+  "DC800V",
+  "DC1000V"
+ ],
+ "company": {
+  "name": "济南能华机电设备有限公司",
+  "address": "济南市高新区联合财富广场1号楼1506"
+ },
+ "related_sites": [
+  "https://nh.nhpwr.com/",
+  "https://dy.nhpwr.com/"
+ ]
+}

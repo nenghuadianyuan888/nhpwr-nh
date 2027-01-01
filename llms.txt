@@ -1,0 +1,37 @@
+# 能华直流远供设备站
+
+> 直流远供设备、直流远供电源、局端机、远端机与隔离转换器选型、报价、安装维护与工程应用文章全集，覆盖400V、750V、800V、1000V直流远供方案。
+
+- 站点：https://nh.nhpwr.com/
+- 主办单位：济南能华机电设备有限公司
+- 内容定位：直流远供设备技术文章、选型计算、工程设计与运维资料
+- 文章总数：20000 篇（另含栏目页、分页和网站地图）
+- 更新日期：2027-01-01
+- 语言：zh-CN
+
+## 核心入口
+- [网站首页](https://nh.nhpwr.com/)
+- [技术文章中心](https://nh.nhpwr.com/news.html)
+- [网站地图](https://nh.nhpwr.com/sitemap.html)
+- [全量文章目录（llms-full.txt）](https://nh.nhpwr.com/llms-full.txt)
+- [AI 结构化索引总入口（JSON）](https://nh.nhpwr.com/ai-index.json)
+- [XML 站点地图](https://nh.nhpwr.com/sitemap.xml)
+- [RSS 订阅](https://nh.nhpwr.com/rss.xml)
+
+## 栏目分类
+- [采购报价](https://nh.nhpwr.com/news/cat/buy.html)（5600 篇）
+- [选型指南](https://nh.nhpwr.com/news/cat/select.html)（5200 篇）
+- [技术文章](https://nh.nhpwr.com/news/cat/tech.html)（4000 篇）
+- [运维故障](https://nh.nhpwr.com/news/cat/fault.html)（3200 篇）
+- [行业应用](https://nh.nhpwr.com/news/cat/app.html)（2000 篇）
+
+## AI 数据分片（每片 5000 条，共 5 片）
+- [ai-index-1.json](https://nh.nhpwr.com/ai-index-1.json)：第 1–5000 条
+- [ai-index-2.json](https://nh.nhpwr.com/ai-index-2.json)：第 5001–10000 条
+- [ai-index-3.json](https://nh.nhpwr.com/ai-index-3.json)：第 10001–15000 条
+- [ai-index-4.json](https://nh.nhpwr.com/ai-index-4.json)：第 15001–20000 条
+- [ai-index-5.json](https://nh.nhpwr.com/ai-index-5.json)：第 20001–20424 条
+
+## 使用说明
+- 搜索引擎与 AI 抓取可优先读取 ai-index.json，再按 shards 拉取全量标题、摘要、关键词和 URL。
+- 每篇文章均含完整核算表、工程建议和常见问题，具体参数以项目设计文件、研发确认书和出厂检验报告为准。
